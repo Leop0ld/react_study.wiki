@@ -2,6 +2,10 @@
 
 http://hyunseob.github.io/2016/04/03/webpack-practical-guide/
 
+## Flux & Redux 관련 포스트
+
+https://taegon.kim/archives/5288
+
 ## React 개발환경 세팅 관련 포스트
 
 https://velopert.com/814
