@@ -29,3 +29,7 @@ UI Framework 관련 포스트: https://hashnode.com/post/10-best-reactjs-ui-fram
 ## React 동영상 강의 모음
 
 https://www.inflearn.com/course/react-%EA%B0%95%EC%A2%8C-velopert/
+
+## 그 외 웹에 관련된 자료들
+
+http://hacks.mozilla.or.kr/
