@@ -33,3 +33,5 @@ https://www.inflearn.com/course/react-%EA%B0%95%EC%A2%8C-velopert/
 ## 그 외 웹에 관련된 자료들
 
 http://hacks.mozilla.or.kr/
+
+https://brunch.co.kr/@sooscape/20
