@@ -6,6 +6,8 @@ http://hyunseob.github.io/2016/04/03/webpack-practical-guide/
 
 https://taegon.kim/archives/5288
 
+http://bestalign.github.io/2015/10/06/cartoon-guide-to-flux/
+
 ## React 개발환경 세팅 관련 포스트
 
 https://velopert.com/814
